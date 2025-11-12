@@ -1,0 +1,7 @@
+D:\C#\BT1\BT1\obj\Debug\BT1.csproj.AssemblyReference.cache
+D:\C#\BT1\BT1\obj\Debug\BT1.csproj.CoreCompileInputs.cache
+D:\C#\BT1\BT1\bin\Debug\BT1.exe.config
+D:\C#\BT1\BT1\bin\Debug\BT1.exe
+D:\C#\BT1\BT1\bin\Debug\BT1.pdb
+D:\C#\BT1\BT1\obj\Debug\BT1.exe
+D:\C#\BT1\BT1\obj\Debug\BT1.pdb
